@@ -1,0 +1,9 @@
+{
+  "name": "iz-cloud-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/count-iz.mjs"
+  }
+}
