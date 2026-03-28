@@ -1,4 +1,4 @@
-const BOT_TOKEN = 'PASTE_YOUR_BOT_TOKEN_HERE';
+const BOT_TOKEN = '8795952382:AAGFauznfpjjzBf8RY5GhFQcZLQf39y6HPw';
 const TZ = 'Europe/Moscow';
 
 const SHEET_REPORTS = 'reports';
